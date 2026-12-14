@@ -23,4 +23,4 @@ Comes in **Tyau** (dark) and **Tyau Light**. They share the same structure; the 
 
 Code colors meet WCAG AAA contrast (7:1 or better) against the editor background, and comments meet AA (4.5:1). No italics: styles stay upright so the text reads evenly.
 
-Tyau Light uses lilac `#5d4697`, rose `#90344a`, mauve `#6f4577`, blue `#3c528a`, sage `#2d5e3e`, peach `#7e4627` and sand `#685116` on `#f7f7f9`, all at 7:1 or better.
+Tyau Light uses lilac `#6130cb`, rose `#a5183a`, mauve `#88259b`, blue `#2350a9`, sage `#146132`, peach `#8a3f10` and sand `#695100` on `#f7f7f9`, with text at `#212026`. Code colors are 7:1 or better and comments 5.5:1.

@@ -3,7 +3,7 @@
   "displayName": "Tyau Theme",
   "publisher": "taze92",
   "description": "A calm, neutral theme with soft rose and lilac accents, in dark and light. Built for Luau and tuned for both the classic and modern VS Code UI.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.150.0"

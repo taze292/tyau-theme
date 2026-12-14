@@ -18,3 +18,7 @@
 ## [0.3.0]
 
 - New Tyau Light variant: soft grey-white base and deeper rose and lilac accents, all at 7:1 contrast or better.
+
+## [0.3.1]
+
+- Tyau Light: more saturated syntax colours, plus darker text, operators and comments, for clearer reading.
