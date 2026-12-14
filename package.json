@@ -1,0 +1,22 @@
+{
+  "name": "tyau-theme",
+  "displayName": "Tyau Theme",
+  "description": "A soft pastel theme with lots of rose and lilac, built for Luau and tuned for both the classic and modern VS Code UI.",
+  "version": "0.2.0",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tyau",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Tyau-color-theme.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Tyau</title>
+  <defs>
+    <clipPath id="rose"><circle cx="106" cy="142" r="56"/></clipPath>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#1b1b1e" stroke="#2a2a2f" stroke-width="4"/>
+  <circle cx="106" cy="142" r="56" fill="#df9aa6"/>
+  <circle cx="150" cy="114" r="56" fill="#b8a4e0"/>
+  <circle cx="150" cy="114" r="56" fill="#c8b2d4" clip-path="url(#rose)"/>
+</svg>
