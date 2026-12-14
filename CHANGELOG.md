@@ -14,3 +14,7 @@
 - No italics.
 - Comments raised to 4.5:1 contrast.
 - Modern UI: the Activity Bar, side bar, editor and panel share one tone.
+
+## [0.3.0]
+
+- New Tyau Light variant: soft grey-white base and deeper rose and lilac accents, all at 7:1 contrast or better.
