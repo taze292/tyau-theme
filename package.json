@@ -2,7 +2,7 @@
   "name": "tyau-theme",
   "displayName": "Tyau Theme",
   "publisher": "taze92",
-  "description": "A calm, neutral theme with soft rose and lilac accents, in dark and light. Built for Luau and tuned for both the classic and modern VS Code UI.",
+  "description": "A calm, neutral theme with soft rose and lilac accents, in dark and light variants. Made for Luau.",
   "version": "0.3.1",
   "icon": "images/icon.png",
   "engines": {
@@ -13,14 +13,12 @@
   ],
   "keywords": [
     "luau",
-    "roblox",
     "dark",
     "light",
     "neutral",
     "pastel",
     "purple",
-    "pink",
-    "modern ui"
+    "pink"
   ],
   "contributes": {
     "themes": [
