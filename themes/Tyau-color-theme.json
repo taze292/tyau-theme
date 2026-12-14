@@ -662,7 +662,7 @@
 		},
 		{
 			"name": "Built-in functions & globals (print, game, math, task …)",
-			"scope": ["support.function", "support.function.builtin", "support.function.library", "support.constant", "support.variable", "variable.language.global", "constant.language.roblox"],
+			"scope": ["support.function", "support.function.builtin", "support.function.library", "support.constant", "support.variable", "variable.language.global"],
 			"settings": { "foreground": "#c8b2d4" }
 		},
 		{
